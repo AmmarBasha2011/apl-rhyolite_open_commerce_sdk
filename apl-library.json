@@ -1,20 +1,20 @@
 {
-  "name": "rhyolite_open_commerce_sdk",
-  "package": "rhyolite-open-commerce-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة rhyolite_open_commerce_sdk — مكتبة rhyolite_open_commerce_sdk للغة APL للغة APL",
-  "description": "مكتبة rhyolite_open_commerce_sdk للغة APL. كلمات عربية للغة APL تلف حزمة rhyolite_open_commerce_sdk.",
-  "entry": "rhyolite_open_commerce_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rhyolite-open-commerce-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rhyolite_open_commerce_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rhyolite_open_commerce_sdk"
+ "name": "rhyolite_open_commerce_sdk",
+ "package": "rhyolite-open-commerce-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة rhyolite_open_commerce_sdk للغة APL",
+ "description": "مكتبة rhyolite_open_commerce_sdk للغة APL. كلمات عربية للغة APL تلف حزمة rhyolite_open_commerce_sdk.",
+ "entry": "rhyolite_open_commerce_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rhyolite-open-commerce-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rhyolite_open_commerce_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rhyolite_open_commerce_sdk"
 }
