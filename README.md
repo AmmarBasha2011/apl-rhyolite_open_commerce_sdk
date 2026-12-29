@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة rhyolite_open_commerce_sdk للغة APL
 
 مكتبة rhyolite_open_commerce_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rhyolite_open_commerce_sdk`.
